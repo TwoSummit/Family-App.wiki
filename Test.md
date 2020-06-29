@@ -1,1 +1,1 @@
-* [Home](www.github.com/TwoSummit/Family-App/wiki)
+* [Home](https://github.com/TwoSummit/Family-App/wiki)
